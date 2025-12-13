@@ -257,7 +257,7 @@ footer{
     <div class="shop">
 <img src=https://github.com/Divyasaraswat01/maruti-traders/blob/main/ac.jpg alt="ac.stock">
 <img src="https://github.com/Divyasaraswat01/maruti-traders/blob/main/shop.jpgalt=stock>
-<img src="C:\Users\divya\OneDrive\Documents\maruti traders\images\stock.jpg">
+<img src="https://github.com/Divyasaraswat01/maruti-traders/blob/main/stock.jpg>
 </div>
 </section>
 
