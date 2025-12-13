@@ -255,7 +255,7 @@ footer{
 <section id="brands">
     <h2>Brands We Deal In</h2>
     <div class="shop">
-<img src="C:\Users\divya\OneDrive\Documents\maruti traders\images\ac.jpg" alt="ac.stock">
+<img src=https://github.com/Divyasaraswat01/maruti-traders/blob/main/ac.jpg alt="ac.stock">
 <img src="C:\Users\divya\OneDrive\Documents\maruti traders\images\shop.jpg" alt=stock>
 <img src="C:\Users\divya\OneDrive\Documents\maruti traders\images\stock.jpg">
 </div>
