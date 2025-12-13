@@ -256,8 +256,8 @@ footer{
     <h2>Brands We Deal In</h2>
     <div class="shop">
 <img src=https://github.com/Divyasaraswat01/maruti-traders/blob/6dd1e537274ad752070752fab98876e77f5c7d37/ac.jpg alt="ac.stock">
-<img src="https://github.com/Divyasaraswat01/maruti-traders/blob/main/shop.jpgalt=stock>
-<img src="https://github.com/Divyasaraswat01/maruti-traders/blob/main/stock.jpg>
+<img src=https://github.com/Divyasaraswat01/maruti-traders/blob/main/shop.jpgalt=stock>
+<img src=https://github.com/Divyasaraswat01/maruti-traders/blob/main/stock.jpg>
 </div>
 </section>
 
