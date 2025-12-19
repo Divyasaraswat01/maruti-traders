@@ -32,7 +32,7 @@ header{
 }
 
 /* LOGO */
-.logo{
+/*.logo{
     display:flex;
     flex-direction:column;
     line-height:1.1;
@@ -43,7 +43,34 @@ header{
 }
 .logo span:last-child{
     font-size:12px;
+    opacity:0.9;*/
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo img{
+    height:50px;      /* change size if needed */
+    width:auto;
+}
+
+.logo-text{
+    display:flex;
+    flex-direction:column;
+    line-height:1.1;
+}
+
+.logo-text span:first-child{
+    font-size:22px;
+    font-weight:bold;
+}
+
+.logo-text span:last-child{
+    font-size:12px;
     opacity:0.9;
+}
+
 }
 
 nav a{
@@ -133,7 +160,7 @@ section h2{
     text-align:center;
 }
 .brands img{
-    max-width:100px;
+    max-width:50px;
     filter:grayscale(100%);
 width:50px;
     height:50px;        /* controls image height */
@@ -178,10 +205,13 @@ footer{
 
 <header>
     <div class="logo">
+    <img src="images/logo.png" alt="Maruti Traders Logo">
+    <div class="logo-text">
         <span>Maruti Traders</span>
         <span>Electrical & Home Appliances</span>
     </div>
-    <nav>
+</div>
+<nav>
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#products">Products</a>
@@ -255,9 +285,9 @@ footer{
 <section id="brands">
     <h2>Brands We Deal In</h2>
     <div class="shop">
-<img src=ac.jpgalt="ac.stock">
-<img src="C:\Users\divya\OneDrive\Documents\maruti traders\images\shop.jpg" alt=stock>
-<img src="C:\Users\divya\OneDrive\Documents\maruti traders\images\stock.jpg">
+<img src="images/ac.jpg" alt="ac.stock">
+<img src="images/shop.jpg" alt=stock>
+<img src="images/stock.jpg">
 </div>
 </section>
 
@@ -277,7 +307,7 @@ footer{
 <!-- MAP -->
 <section class="map">
     <h2>Our Location</h2>
-    <iframe src="https://share.google/GBVubApTXpXacW53y=Golani+Naka+Vasai+East&output=embed"></iframe>
+    <iframe src="https://www.google.com/maps?q=Golani+Naka+Vasai+East&output=embed"></iframe>
 </section>
 
 <footer>
